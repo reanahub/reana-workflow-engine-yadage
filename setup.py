@@ -79,7 +79,7 @@ setup(
         "reana_workflow_engine_yadage",
     ],
     zip_safe=False,
-    python_requires=">=3.8",
+    python_requires=">=3.12",
     install_requires=install_requires,
     entry_points={
         "console_scripts": [
